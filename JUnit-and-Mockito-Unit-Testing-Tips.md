@@ -537,9 +537,4 @@ Verify statements ensure that the correct DAO were called. userRepository and pa
 	verify(passwordRepository, never()).findFirstByUserAccountIdOrderByEffectiveDateDesc(any(Integer.class));
     }
 ```
-### Source Code 
-
-[Login User Test: Unedited](https://github.com/eWorldES/eWorld-Suggestion-Box/blob/EWSB-33/ChangeUserPassword/server/src/test/java/com/eworld/server/testuser/LoginUser.java)
-
-[UserServiceImpl: Unedited](https://github.com/eWorldES/eWorld-Suggestion-Box/blob/EWSB-33/ChangeUserPassword/server/src/main/java/com/eworld/server/user/UserServiceImpl.java)
 
